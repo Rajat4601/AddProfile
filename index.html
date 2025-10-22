@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Add / Edit Niwasi</title>
+  <link rel="stylesheet" href="addniwasi.css" />
+</head>
+<body>
+  <div class="container">
+    <!-- LOGO + TITLE -->
+    <div id="formlogo">
+      <img src="HD_Brahma Kumaris Official Logo - with text (Red).png" onerror="this.style.display='none'" />
+      <h1>Niwasi Recharge System</h1>
+      <div class="mini">Add or edit Niwasi — includes Department & Complex</div>
+    </div>
+
+    <!-- TOP NAV -->
+    <div class="top-nav">
+      <a class="tab-link active" href="addniwasi.html">Add Niwasi</a>
+    </div>
+
+    <!-- SEARCH ROW -->
+    <div class="search-row">
+      <input id="globalSearch" placeholder="Search by Niwasi ID, name or phone number..." disabled />
+      <button id="btnExport" class="small-btn" disabled >Export</button>
+    </div>
+
+    <!-- FORM TITLE -->
+    <div class="page-head">
+      <h2 id="formTitle">Add Niwasi</h2>
+    </div>
+
+    <!-- NIWASI DETAILS -->
+    <div class="form-row">
+      <div class="niwasi-details">
+        <label>Niwasi ID *</label>
+        <input id="niwasiId" type="text" placeholder="e.g. N1001" />
+      </div>
+      <div class="niwasi-details">
+        <label>Name *</label>
+        <input id="niwasiName" type="text" placeholder="Full name" />
+      </div>
+    </div>
+
+    <div class="form-row">
+      <div class="niwasi-details">
+        <label>Department</label>
+        <input id="department" type="text" placeholder="e.g. Bhandara" />
+      </div>
+      <div class="niwasi-details">
+        <label>Complex / Block</label>
+        <input id="complex" type="text" placeholder="e.g. Kamal Kunj" />
+      </div>
+    </div>
+
+    <!-- PRIMARY + ALTERNATE -->
+    <div id="primary-section">
+      <div class="form-row">
+        <div style="flex:1">
+          <label>Primary Phone *</label>
+          <input id="primaryPhone" type="text" placeholder="Primary number" style="width: 250px;" />
+        </div>
+        <div style="width:150px">
+          <label>Network</label>
+          <select id="primaryNetwork">
+            <option value="">Operator</option>
+            <option>Airtel</option>
+            <option>Jio</option>
+            <option>VI</option>
+            <option>BSNL</option>
+            <option>Other</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="form-row">
+        <div style="flex:1">
+          <label>Alternate Numbers</label>
+          <div id="altContainer"></div>
+        </div>
+        <div style="width:120px;display:flex;align-items:flex-end">
+          <button id="btnAddAlt" class="blue-btn">+ Add</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- ADD RECHARGE BUTTON -->
+    <div style="margin-top:20px;">
+      <button id="showRechargeBtn" class="blue-btn" style="width:220px;">+ Add Recharge Details</button>
+    </div>
+
+    <!-- RECHARGE DETAILS -->
+    <div id="add-plan-info" style="margin-top:12px; display:none;">
+      <h2>Add Recharge</h2>
+      <div class="form-row">
+        <div style="flex:1">
+          <label>Select Number</label>
+          <select id="rechargeNumber" disabled><option value="">Select number</option></select>
+        </div>
+        <div style="width:110px">
+          <label>Amount (₹)</label>
+          <input id="rechargeAmount" type="number" />
+        </div>
+        <div style="width:160px">
+          <label>Recharge Date</label>
+          <input id="rechargeDate" type="date" />
+        </div>
+        <div style="width:120px">
+          <label>Validity (days)</label>
+          <input id="rechargeValidity" type="number" />
+        </div>
+        <div style="width:140px;">
+          <label>Expiry (auto)</label>
+          <input id="rechargeExpiry" readonly />
+        </div>
+      </div>
+
+      <div class="plan-container">
+        <div class="plan-left">
+          <label for="planNote" class="plan-label">Plan Note</label>
+          <textarea id="planNote" placeholder="Write plan note..." rows="2"></textarea>
+          <select id="paymentReceived">
+            <option value="">Payment Received</option>
+            <option value="Yes">Yes</option>
+            <option value="No">No</option>
+          </select>
+        </div>
+        <div>
+          <button id="addRechargeBtn" class="green-btn">Add Recharge</button>
+        </div>
+      </div>
+
+      <div id="stagedBox" style="margin-top:12px"></div>
+    </div>
+
+    <!-- SAVE + CLEAR -->
+    <div style="margin-top:12px;display:flex;gap:8px">
+      <button id="saveNiwasiBtn" class="submit-btn">Save Niwasi</button>
+      <button id="clearFormBtn" class="blue-btn" style="width:160px">Clear</button>
+    </div>
+  </div>
+
+ 
+</body>
+<script src="profilepage_js.js"></script>
+</html>

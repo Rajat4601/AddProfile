@@ -1,0 +1,384 @@
+/* =========================================================
+ 🎨 ADD / EDIT NIWASI — MODERN DASHBOARD FORM STYLE
+------------------------------------------------------------
+ 💎 Rajat Sharma | Niwasi Recharge System
+ 🎨 Theme: Deep Red (#C53030) with Neutral Gray (#F8F9FA)
+     Professional finish with soft shadows & clean contrast
+========================================================= */
+
+/* =========================================================
+ 🌈 THEME VARIABLES
+========================================================= */
+:root {
+  --bg: #f8f9fb;
+  --accent: #c53030;
+  --accent-dark: #a72020;
+  --accent-light: #ffe8e6;
+  --muted: #6c757d;
+  --card: #ffffff;
+  --border: #e9ecef;
+  --shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+  --text-base: 16px;
+  --text-small: 14px;
+  --text-large: 20px;
+}
+
+/* =========================================================
+ ✨ RESET & BASE
+========================================================= */
+* {
+  box-sizing: border-box;
+  font-family: "Inter", "Segoe UI", system-ui, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: var(--bg);
+  color: #1a1a1a;
+  font-size: var(--text-base);
+  line-height: 1.6;
+}
+
+/* =========================================================
+ 🧱 CONTAINER & HEADER
+========================================================= */
+.container {
+  max-width: 980px;
+  margin: 30px auto;
+  padding: 28px;
+  background: var(--card);
+  border-radius: 14px;
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+#formlogo {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  text-align: center;
+  padding: 20px 0;
+}
+
+#formlogo img {
+  width: 64px;
+  height: 64px;
+  object-fit: contain;
+}
+
+#formlogo h1 {
+  font-size: 26px;
+  color: var(--accent-dark);
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.mini {
+  color: var(--muted);
+  font-size: var(--text-small);
+}
+
+/* =========================================================
+ 🔗 NAVIGATION & SEARCH
+========================================================= */
+.top-nav {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin: 18px 0 26px;
+}
+
+.tab-link {
+  padding: 9px 16px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 500;
+  color: #333;
+  background: #fff;
+  border: 1px solid var(--border);
+  transition: all 0.2s ease;
+}
+
+.tab-link:hover {
+  background: #f8f8f8;
+}
+
+.tab-link.active {
+  background: var(--accent);
+  color: #fff;
+  border-color: var(--accent);
+}
+
+.search-row {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  margin-bottom: 24px;
+  padding: 12px 14px;
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  box-shadow: var(--shadow);
+}
+
+.search-row input {
+  flex: 1;
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  background: #fdfdfd;
+  transition: 0.2s;
+}
+
+.search-row input:focus {
+  border-color: var(--accent);
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(197, 48, 48, 0.15);
+}
+
+/* =========================================================
+ 🧩 FORM ELEMENTS
+========================================================= */
+label {
+  display: block;
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 6px;
+}
+
+input[type="text"],
+input[type="number"],
+input[type="date"],
+select {
+  width: 100%;
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  background: #fff;
+  font-size: 15px;
+  transition: 0.2s ease;
+}
+
+input:focus,
+select:focus {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px rgba(197, 48, 48, 0.15);
+}
+
+.form-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 36px;
+  margin-top: 18px;
+}
+
+/* =========================================================
+ 💬 ALT NUMBERS (CHIPS)
+========================================================= */
+#altContainer {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.chip {
+  background: #f7f7f7;
+  border: 1px solid #ddd;
+  padding: 6px 10px;
+  border-radius: 16px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: var(--text-small);
+}
+
+.chip button {
+  background: transparent;
+  border: none;
+  color: #999;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.chip button:hover {
+  color: var(--accent-dark);
+}
+
+/* =========================================================
+ 💳 PLAN SECTION
+========================================================= */
+.plan-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: 12px;
+  padding: 14px;
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  box-shadow: var(--shadow);
+}
+
+.plan-left {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+}
+
+.plan-left textarea {
+  width: 230px;
+  height: 60px;
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 14px;
+  resize: none;
+  background: #fafafa;
+}
+
+.plan-left select {
+  width: 150px;
+  padding: 8px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  background: #fafafa;
+}
+
+/* =========================================================
+ 🖲️ BUTTONS (Professional Palette)
+========================================================= */
+button {
+  cursor: pointer;
+  font-weight: 500;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 16px;
+  transition: all 0.2s ease;
+}
+
+/* Primary Accent */
+.submit-btn {
+  background: linear-gradient(90deg, var(--accent), var(--accent-dark));
+  color: #fff;
+}
+.submit-btn:hover {
+  background: linear-gradient(90deg, var(--accent-dark), var(--accent));
+  box-shadow: 0 4px 10px rgba(197, 48, 48, 0.3);
+}
+
+/* Blue Variant (Professional Tone) */
+.blue-btn {
+  background: linear-gradient(90deg, #1e40af, #1d4ed8); /* deeper, calmer blues */
+  color: #fff;
+}
+.blue-btn:hover {
+  background: linear-gradient(90deg, #1d4ed8, #1e40af);
+  box-shadow: 0 4px 10px rgba(30, 64, 175, 0.25);
+}
+
+/* Green Variant */
+.green-btn {
+  background: linear-gradient(90deg, #16a34a, #15803d);
+  color: #fff;
+}
+.green-btn:hover {
+  box-shadow: 0 4px 10px rgba(22, 163, 74, 0.3);
+}
+
+/* Red Variant */
+.red-btn {
+  background: linear-gradient(90deg, #dc2626, #b91c1c);
+  color: #fff;
+}
+.red-btn:hover {
+  box-shadow: 0 4px 10px rgba(220, 38, 38, 0.3);
+}
+
+/* Small Buttons */
+.small-btn {
+  background: var(--accent);
+  color: #fff;
+  border-radius: 6px;
+  padding: 8px 14px;
+  font-size: var(--text-small);
+}
+.small-btn:hover {
+  background: var(--accent-dark);
+}
+
+/* =========================================================
+ 📋 TABLE
+========================================================= */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 14px;
+  font-size: 15px;
+  background: #fff;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: var(--shadow);
+}
+
+table th,
+table td {
+  padding: 10px 12px;
+  border-bottom: 1px solid #f0f0f0;
+  text-align: left;
+}
+
+table th {
+  background: var(--accent-light);
+  color: var(--accent-dark);
+  font-weight: 600;
+}
+
+/* =========================================================
+ 📱 RESPONSIVE
+========================================================= */
+@media (max-width: 700px) {
+  .container {
+    margin: 12px 8px;
+    padding: 18px;
+  }
+
+  .form-row {
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  .plan-container {
+    flex-direction: column;
+  }
+
+  table th,
+  table td {
+    font-size: 13px;
+  }
+}
+
+
+/* =========================================================
+ 🚨 VISUAL ERROR HIGHLIGHTS
+========================================================= */
+input.error,
+select.error {
+  border-color: #dc2626 !important;
+  box-shadow: 0 0 0 3px rgba(220, 38, 38, 0.2) !important;
+  background: #fff6f6;
+  transition: 0.3s ease;
+}
+
+input.error:focus,
+select.error:focus {
+  outline: none;
+  border-color: #b91c1c !important;
+  box-shadow: 0 0 0 3px rgba(185, 28, 28, 0.25) !important;
+}
